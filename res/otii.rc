@@ -1,0 +1,25 @@
+#include <winver.h>
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 0,2,0,0
+PRODUCTVERSION 0,2,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "FileDescription", "Oregon Trail II (Windows 10/11 port)"
+      VALUE "ProductName", "Oregon Trail II"
+      VALUE "FileVersion", "0.2.0"
+      VALUE "ProductVersion", "0.2.0"
+      VALUE "OriginalFilename", "OregonTrailII.exe"
+      VALUE "LegalCopyright", "Unofficial port, GPL-3.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+#ifndef _MSC_VER
+1 24 "otii.manifest"
+#endif

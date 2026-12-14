@@ -1,0 +1,5 @@
+200 click 150 107
+300 type Tester
+450 click 155 140
+550 type Home
+850 click 115 188

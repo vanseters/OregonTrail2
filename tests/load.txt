@@ -1,0 +1,4 @@
+14000 click 223 432
+16000 type TESTTRIP
+17400 click 414 175
+21500 click 510 179
